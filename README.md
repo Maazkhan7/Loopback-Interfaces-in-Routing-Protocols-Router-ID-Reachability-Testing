@@ -25,6 +25,8 @@ A loopback interface is a virtual interface on a router that is **never physical
 
 ## 🗺️ Network Topology
 
+![Network topology](images/topology.png)
+
 ```
    L1: 10.1.1.1/32          L1: 20.1.1.1/32          L1: 30.1.1.1/32
    (Router ID / test IP)    (Router ID / test IP)    (Router ID / test IP)
@@ -238,6 +240,30 @@ Success rate is 100 percent (5/5), round-trip min/avg/max = 5/8/16 ms
 - Cisco Packet Tracer
 - Cisco IOS (RIPv2, Loopback Interfaces, Extended Ping)
 - `show ip route`, `show ip route <ip>`, `ping` (standard and extended)
+
+---
+
+## 📸 Screenshots
+
+**R1 IP route**
+
+![R1 IP route](images/01-r1-ip-route.png)
+
+**IP route**
+
+![IP route](images/02-ip-route.png)
+
+**R1 ping**
+
+![R1 ping](images/03-r1-ping.png)
+
+**R3 ping**
+
+![R3 ping](images/04-r3-ping.png)
+
+**R1 ping**
+
+![R1 ping](images/05-r1-ping.png)
 
 ---
 
